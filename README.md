@@ -20,7 +20,7 @@
 - Hiệu suất theo Site Finder / team; danh sách nhắc việc tự động theo quy tắc nghiệp vụ.
 - Kế hoạch phủ phường theo nhóm ưu tiên; tra cứu chi tiết từng mặt bằng, lọc đa chiều.
 
-**Kết quả (dự án thực tế):** thời gian cập nhật báo cáo giảm từ 2–4 giờ (Excel thủ công) xuống dưới 1 phút xử lý; kiểm tra lỗi dữ liệu tự động.
+**Kết quả (dự án thực tế):** thời gian cập nhật báo cáo giảm từ 2–4 giờ (Excel thủ công) xuống còn 5 phút; kiểm tra lỗi dữ liệu tự động.
 
 **Problem:** track the New Store Opening pipeline of an F&B chain – hundreds of candidate sites entered by the Site Finder team, moving through several approval stages, reported to management daily.
 
@@ -31,7 +31,7 @@
 - Performance by Site Finder / team; automatic follow-up reminders driven by business rules.
 - Ward coverage plan by priority group; drill-down search and multi-dimensional filters.
 
-**Impact (real project):** report update time cut from 2–4 hours (manual Excel) to under 1 minute of processing, with automated data-quality checks.
+**Impact (real project):** report update time cut from 2–4 hours (manual Excel) to 5 minutes, with automated data-quality checks.
 
 **Công cụ / Tools:** Python (pandas), HTML/CSS/JavaScript, Excel, Claude Code.
 
